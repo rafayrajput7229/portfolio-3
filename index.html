@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rafay Rajput | Junior AI Automation Developer</title>
+<title>Rafay Rajput | AI Automation Developer</title>
 <meta name="description" content="Portfolio of Rafay Rajput, Junior AI Automation Developer. n8n workflows, AI agents, voice agents, chatbots and API integrations.">
 <meta property="og:title" content="Rafay Rajput | Junior AI Automation Developer">
 <meta property="og:description" content="AI receptionists, voice agents and n8n workflow automation projects.">
@@ -106,6 +106,22 @@ section{padding:96px 0}
 .clist{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
 .clist a{background:rgba(7,19,31,.7);border:1px solid var(--line);border-radius:14px;padding:13px 22px;font-size:.92rem;transition:.25s}
 .clist a:hover{border-color:var(--teal);transform:translateY(-2px)}
+
+.cvid{display:grid;grid-template-columns:auto 1fr;gap:38px;align-items:center;padding:24px;margin-bottom:26px}
+.phone{width:min(270px,70vw);border-radius:30px;padding:10px;background:#0b1118;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.phone video{width:100%;border-radius:22px;background:#000}
+.tog{display:flex;gap:8px;margin:14px 0}
+.tog button{cursor:pointer;font:inherit;font-size:.85rem;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);padding:8px 18px;border-radius:999px;transition:.25s}
+.tog button.on{color:#04202a;background:linear-gradient(120deg,var(--teal),var(--blue));border-color:transparent}
+.subh{margin:54px 0 22px}.subh small{color:var(--teal);letter-spacing:3px;font-weight:700;font-size:.72rem}.subh h3{font-size:1.6rem;margin-top:6px}.subh p{color:var(--muted);font-size:.92rem;margin-top:6px;max-width:620px}
+.webs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.web{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.wprev{position:relative;height:240px;overflow:hidden;background:#0d1620;border-bottom:1px solid var(--line)}
+.wprev iframe{position:absolute;left:0;top:0;border:0;width:1280px;height:800px;transform-origin:0 0;pointer-events:none;background:#fff}
+.wprev .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+.wbody{padding:22px}.wbody h3{font-size:1.2rem;margin:10px 0 6px}.wbody p{color:var(--muted);font-size:.92rem;margin-bottom:12px}
+.go{display:inline-block;margin-top:14px;font-weight:600;font-size:.9rem;color:var(--teal)}
+@media(max-width:860px){.cvid{grid-template-columns:1fr;justify-items:center}.cvid>div:last-child{width:100%}}
 footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 #top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(12,29,46,.9);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40}
 #top.show{opacity:1;pointer-events:auto}
@@ -146,7 +162,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
 </div></header>
 
 <div class="strip"><div class="wrap">
- <div class="s"><b class="grad">5</b><span>Projects built</span></div>
+ <div class="s"><b class="grad">8</b><span>Projects built</span></div>
  <div class="s"><b class="grad">Voice</b><span>Urdu AI call agent demo</span></div>
  <div class="s"><b class="grad">n8n</b><span>Core automation tool</span></div>
  <div class="s"><b class="grad">24/7</b><span>Learning &amp; building</span></div>
@@ -193,6 +209,19 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
  </div>
  <div style="height:26px"></div>
 
+ <div class="glass cvid rv">
+  <div class="phone"><video id="cv" controls preload="metadata" playsinline poster="clinic-urdu-poster.jpg"><source id="cvs" src="clinic-urdu.mp4" type="video/mp4"></video></div>
+  <div>
+   <span class="badge">WHATSAPP BOT · DEMO VIDEO</span>
+   <h3>Clinic WhatsApp Appointment Bot</h3>
+   <div class="tog"><button class="on" data-l="urdu">اردو</button><button data-l="english">English</button></div>
+   <p>A patient chats with the clinic assistant, picks an option (appointment booking, clinic info, location, fees, complaint), shares name, phone and service in one message, then gives the preferred date and time. The bot repeats a summary, the patient confirms, and the appointment is saved.</p>
+   <ul class="pts"><li>Menu-based chat flow, built for WhatsApp-style conversations</li><li>Collects details and confirms before saving</li><li>Appointments and patient records kept in Google Sheets</li><li>Two demo versions: Urdu and English</li></ul>
+   <div class="chips"><span>n8n</span><span>AI</span><span>Google Sheets</span><span>WhatsApp</span></div>
+  </div>
+ </div>
+ 
+
  <div class="glass proj rv">
   <div class="pimg" data-zoom><img src="homefix.jpg" alt="HomeFix AI Receptionist n8n workflow" loading="lazy"><em>Click to zoom</em></div>
   <div class="pbody">
@@ -226,10 +255,33 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
   </div>
  </div>
 
+ <div class="glass proj rev rv">
+  <div class="pimg" data-zoom><img src="realestate-workflow.png" alt="UAE Real Estate WhatsApp Outreach n8n workflow" loading="lazy"><em>Click to zoom</em></div>
+  <div class="pbody">
+   <span class="badge">OUTREACH AUTOMATION</span><span class="status">Built &amp; running</span>
+   <h3>Dubai Real Estate WhatsApp Outreach</h3>
+   <p>An n8n workflow that finds real estate agencies in Dubai and starts the conversation for me on WhatsApp.</p>
+   <ul class="pts"><li>Searches Google Maps by Dubai area (Marina, Business Bay, JVC and more) and keeps real estate agencies only</li><li>Finds a WhatsApp-ready mobile number from Maps or the agency's website</li><li>Checks the Google Sheet so no business is ever contacted twice</li><li>Sends a short personalised intro with the agency's name and logs every result</li><li>Safety built in: daily limit, random delays, message variations, blacklist tab and a STOP option</li></ul>
+   <div class="chips"><span>n8n</span><span>Serper (Google Maps)</span><span>Google Sheets</span><span>Node.js WhatsApp bridge</span></div>
+  </div>
+ </div>
+
  <div class="more rv">
   <div class="glass"><span class="badge">N8N · DEMOS</span><h3>n8n Workflow Automation</h3><p>Workflow demos using webhooks, conditional logic, data processing and Google Sheets to automate repetitive tasks and organize business information.</p><div class="chips"><span>n8n</span><span>Webhooks</span><span>JSON</span></div></div>
   <div class="glass"><span class="badge">CHATBOT · PROTOTYPE</span><h3>Business Enquiry Automation</h3><p>Prototype workflows that capture customer enquiries and order details and organize them into structured records.</p><div class="chips"><span>n8n</span><span>Chatbot</span><span>Google Sheets</span></div></div>
+ 
+ <div class="subh rv"><small>WEBSITE DESIGNS</small><h3>Frontend website demos</h3><p>Designed and customized with AI assistance (Claude) in VS Code. These are frontend demos, the built-in assistants are rule-based and not connected to an AI model.</p></div>
+ <div class="webs rv">
+  <a class="glass web" href="https://rafayrajput7229.github.io/my-website1/" target="_blank" rel="noopener">
+   <div class="wprev" data-url="https://rafayrajput7229.github.io/my-website1/"><div class="ph">Loading live preview…</div></div>
+   <div class="wbody"><span class="badge">E-COMMERCE · DESIGN SHOWCASE</span><h3>RAO SAHAB, Luxury Fragrances</h3><p>A fictional premium perfume brand. Animated intro, product collection, search, cart, checkout form and a built-in fragrance assistant.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Built with AI assistance</span></div><span class="go">View live demo →</span></div>
+  </a>
+  <a class="glass web" href="https://rafayrajput7229.github.io/GUNS-WEBSITE/" target="_blank" rel="noopener">
+   <div class="wprev" data-url="https://rafayrajput7229.github.io/GUNS-WEBSITE/"><div class="ph">Loading live preview…</div></div>
+   <div class="wbody"><span class="badge">E-COMMERCE · DEMO STORE</span><h3>Rajput Stores, Airsoft Collection</h3><p>A demo online store with product filters (rifles, pistols, sniper), search, cart and a built-in assistant. Demo content only.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Built with AI assistance</span></div><span class="go">View live demo →</span></div>
+  </a>
  </div>
+</div>
 </div></section>
 
 <section class="alt" id="skills"><div class="wrap">
@@ -279,6 +331,14 @@ const lb=$('#lb'),lbi=lb.querySelector('img');
 document.querySelectorAll('[data-zoom]').forEach(el=>el.addEventListener('click',()=>{const i=el.querySelector('img');lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('open')}));
 lb.onclick=()=>lb.classList.remove('open');
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+
+// clinic video toggle
+document.querySelectorAll('.tog button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.tog button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ const v=document.getElementById('cv'),s=document.getElementById('cvs'),l=b.dataset.l;
+ v.pause();s.src='clinic-'+l+'.mp4';v.poster='clinic-'+l+'-poster.jpg';v.load();
+}));arget;if(!w.querySelector('iframe')){const f=document.createElement('iframe');f.src=w.dataset.url;f.setAttribute('tabindex','-1');f.setAttribute('title','Live preview');f.loading='lazy';f.addEventListener('load',()=>{const ph=w.querySelector('.ph');if(ph)ph.remove()});w.appendChild(f);fit()}pio.unobserve(w)}}),{rootMargin:'200px'});
+prevs.forEach(w=>pio.observe(w));addEventListener('resize',fit);
 </script>
 </body>
 </html>
